@@ -1,0 +1,10 @@
+sentence-transformers
+transformers
+scikit-learn
+numpy
+chromadb
+django
+pandas
+PyPDF2
+pdfplumber
+PyMuPDF
